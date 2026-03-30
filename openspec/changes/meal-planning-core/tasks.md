@@ -1,8 +1,9 @@
 ## 1. Database & Schema
 
-- [ ] 1.1 Create the `Meal` entity/table with columns: `id`, `userId`, `date`, `type` (Enum: BREAKFAST, LUNCH, DINNER), `notes` (TEXT), and `dishes` (JSONB).
-- [ ] 1.2 Run database migrations to apply the new schema.
-- [ ] 1.3 Add a GIN index on the `dishes` column for future performance.
+- [x] 1.1 Create the `Meal` entity/table with columns: `id`, `userId`, `date`, `type` (Enum: BREAKFAST, LUNCH, DINNER), `notes` (TEXT), and `dishes` (JSONB).
+- [x] 1.2 Run database migrations to apply the new schema.
+- [x] 1.3 Add a GIN index on the `dishes` column for future performance.
+- [x] 1.4 Configure the `.env` file for local development and initialize the `PrismaService` for the backend.
 
 ## 2. Core Meal Planning API
 
